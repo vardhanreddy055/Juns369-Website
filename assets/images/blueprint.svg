@@ -1,0 +1,41 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 600 360" fill="none">
+  <defs>
+    <pattern id="grid" width="20" height="20"
+      patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none"
+        stroke="#233b56" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="360" fill="#0a1422"/>
+  <rect width="600" height="360" fill="url(#grid)"/>
+
+  <g stroke="#78a9d8" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 285H545"/>
+    <path d="M95 285V145L220 75L345 145V285"/>
+    <path d="M220 75V285"/>
+    <path d="M95 145L220 215L345 145"/>
+    <path d="M95 190L220 260L345 190"/>
+    <path d="M95 235L185 285"/>
+    <path d="M345 285V180L425 135L505 180V285"/>
+    <path d="M425 135V285"/>
+    <path d="M345 180L425 225L505 180"/>
+    <path d="M345 225L425 270L505 225"/>
+  </g>
+
+  <g stroke="#a8c9e9" stroke-width="1" opacity=".7">
+    <path d="M75 310H525M75 302V318M525 302V318"/>
+    <path d="M65 145V285M57 145H73M57 285H73"/>
+    <path d="M220 45V65M210 55H230"/>
+    <circle cx="220" cy="75" r="5"/>
+    <circle cx="425" cy="135" r="5"/>
+  </g>
+
+  <g fill="#a8c9e9" font-family="monospace" font-size="10">
+    <text x="235" y="330">STRUCTURAL CONCEPT</text>
+    <text x="20" y="25">JUNS369 / ENG-01</text>
+    <text x="485" y="25">NTS</text>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+﻿@keyframes textEnter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blueprintDraw {
+  from { stroke-dashoffset: 1200; }
+  to { stroke-dashoffset: 0; }
+}
+
+.hero-copy.entering .eyebrow {
+  animation: textEnter .65s var(--ease) both;
+}
+
+.hero-copy.entering h1 {
+  animation: textEnter .85s .1s var(--ease) both;
+}
+
+.hero-copy.entering p {
+  animation: textEnter .85s .2s var(--ease) both;
+}
+
+.hero-copy.entering .hero-actions {
+  animation: textEnter .85s .3s var(--ease) both;
+}
+
+#progress-fill.running {
+  animation: progress 7s linear forwards;
+}
+
+.js-motion .reveal {
+  transition: opacity .85s var(--ease),
+    transform .85s var(--ease);
+}
+
+.js-motion .reveal.pending {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.js-motion .reveal.pending:focus-within {
+  opacity: 1;
+  transform: none;
+}
+
+.blueprint-art {
+  overflow: hidden;
+}
+
+.gallery-card.filtered-in {
+  animation: textEnter .45s var(--ease) both;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .js-motion .reveal.pending {
+    opacity: 1;
+    transform: none;
+  }
+}
