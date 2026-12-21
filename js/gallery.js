@@ -6,8 +6,6 @@
       "Roadworks and associated civil infrastructure."],
     ["Infrastructure Works",
       "Civil works and infrastructure project support."],
-    ["Labour Supply",
-      "Workforce coordination for construction sites."],
     ["Electrical Works",
       "Electrical works coordination for building projects."],
     ["Plumbing Works",
